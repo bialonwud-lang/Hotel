@@ -1,0 +1,83 @@
+.card-img-top{
+    position: absolute;
+width: 320px;
+height: 200px;
+left: 431px;
+top: 513px;
+}
+
+
+.nav-link,.navbar-brand{
+    font-weight: 500;
+}
+.img-1{
+    width: 100%;
+    position: relative;
+     background-image: linear-gradient rgba(0, 0, 0, 0.53);
+
+  
+    
+}
+
+  ul{
+    line-height: 28px;
+    color: rgba(79, 79, 79, 1);
+
+  } 
+  ul,li{
+    color: rgba(62, 60, 60, 1);
+
+  }
+
+
+.main{
+     
+}
+.img-2{
+    height: 350px;
+    width: 450px;
+    margin-top: 40px;
+}
+.purple{
+
+    background: rgba(155, 81, 224, 1);
+border-radius: 0;
+border: none;
+}
+.btn-2{
+    gap: 18%;
+}
+.standard{
+    margin-left: 90px;
+    font-weight: bold;
+}
+.price{
+    font-weight: bold;
+     color: rgba(155, 81, 224, 1);
+     font-size: 25px;
+}
+.foot{
+    background: rgba(62, 60, 60, 1);
+color: white;
+font-weight: bold;
+margin-top: 30px;
+position: relative;
+}
+.small{
+    font-size: 12px;
+     ;
+
+}
+.suite:hover{
+  color:  rgba(155, 81, 224, 1); ;
+}
+@media (max-width:790px) {
+  /* .row{
+    display: block;
+  } */
+  .rate{
+    top: 20px;
+    position: absolute;
+  }
+}
+

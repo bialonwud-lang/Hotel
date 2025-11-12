@@ -1,0 +1,40 @@
+.event{
+    background: url(../Rectangle\ 5\ \(1\).png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    position: relative;
+    height: 70vh;
+}
+
+
+
+.content{
+    background-color: rgba(0, 0, 0, 0.5);
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 70vh;
+    width: 100%;
+    padding-top: 100px;
+    align-items: center;
+    text-align: center;
+}
+
+
+.foot{
+    background: rgba(62, 60, 60, 1);
+color: white;
+font-weight: bold;
+margin-top: 30px;
+position: relative;
+}
+.small{
+    font-size: 12px;
+     ;
+}
+
+.nav-link,.navbar-brand{
+    font-weight: 500;
+}
